@@ -1,5 +1,7 @@
 # CAPM Beta Analysis: Five US Stocks vs the S&P 500
 
+[![CI](https://github.com/zisisakrivos05-ops/capm-beta-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/zisisakrivos05-ops/capm-beta-analysis/actions/workflows/ci.yml)
+
 Estimates the market beta of **Amazon, Seagate, Ford, NVIDIA and Microsoft** against the
 S&P 500 using 18 years of daily data (Oct 2008 – Oct 2026, 4,532 trading days), and
 runs formal hypothesis tests on each coefficient.
@@ -70,7 +72,7 @@ Full tables, all 45 hypothesis tests and diagnostic plots are in [`results/repor
 ## Usage
 
 ```bash
-git clone https://github.com/<ZisisAkrivos05-ops>/capm-beta-analysis.git
+git clone https://github.com/zisisakrivos05-ops/capm-beta-analysis.git
 cd capm-beta-analysis
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
