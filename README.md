@@ -103,6 +103,11 @@ for t in standard_tests(res):
 - **Excess returns.** Raw returns are used rather than returns in excess of the risk-free rate, the same choice as in the original workbook. With daily data the difference is small, but a strict CAPM test would subtract the T-bill rate.
 - **Error assumptions.** The residuals have fat tails (see the histograms) and likely heteroskedasticity. Robust (HC/Newey-West) standard errors would be a natural extension.
 
+## Related projects
+
+- [**ecb-greek-banks-event-study**](https://github.com/zisisakrivos05-ops/ecb-greek-banks-event-study) uses this market model as the "normal return" benchmark to measure how Greek bank stocks react to ECB rate decisions, and adds HC1 robust standard errors (one of the extensions listed above).
+- [**equity-portfolio-analysis**](https://github.com/zisisakrivos05-ops/equity-portfolio-analysis) extends single-stock CAPM to a 50-stock panel: tangency portfolios, the GRS test and momentum.
+
 ## Tech
 
 Python · NumPy · pandas · SciPy · Matplotlib · pytest
